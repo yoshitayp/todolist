@@ -3,9 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Nebula To-Do | Premium Task Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1 class="glow-text">Nebula To-Do</h1>
+            <p>Elevate your productivity</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-wrapper">
+                <input type="text" id="todo-input" placeholder="What's on your mind?">
+                <button id="add-btn" class="glow-btn">Add Task</button>
+            </div>
+        </section>
+
+        <div class="list-container">
+            <div id="todo-list" class="scroll-container">
+                <!-- Sample items to showcase the UI -->
+                <div class="todo-item appear">
+                    <div class="checkbox-wrapper">
+                        <div class="custom-checkbox"></div>
+                    </div>
+                    <span>Design a premium UI concept</span>
+                    <button class="delete-btn">&times;</button>
+                </div>
+                <div class="todo-item appear" style="animation-delay: 0.1s">
+                    <div class="checkbox-wrapper">
+                        <div class="custom-checkbox checked"></div>
+                    </div>
+                    <span class="completed">Master CSS animations</span>
+                    <button class="delete-btn">&times;</button>
+                </div>
+                <div class="todo-item appear" style="animation-delay: 0.2s">
+                    <div class="checkbox-wrapper">
+                        <div class="custom-checkbox"></div>
+                    </div>
+                    <span>Implement glassmorphism effects</span>
+                    <button class="delete-btn">&times;</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="app-footer">
+            <div class="stats">
+                <span>3 Total</span>
+                <span>1 Completed</span>
+            </div>
+            <button class="clear-btn">Clear All</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
 </body>
-</html>
+</html>
