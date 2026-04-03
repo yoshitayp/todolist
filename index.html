@@ -3,68 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nebula To-Do | Premium Task Management</title>
+    <title>Tasks</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="blob-container">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
+    <div class="app-wrapper">
+        <div class="app-card">
+            <header class="app-header">
+                <div class="header-content">
+                    <svg class="header-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+                        <path d="M9 12l2 2 4-4"></path>
+                    </svg>
+                    <div>
+                        <h1 class="main-title">Tasks</h1>
+                        <p class="date-display" id="date-display">Today</p>
+                    </div>
+                </div>
+            </header>
 
-    <main class="app-container">
-        <header class="app-header">
-            <h1 class="glow-text">Nebula To-Do</h1>
-            <p>Elevate your productivity</p>
-        </header>
+            <form id="add-form" class="add-container">
+                <div class="input-wrapper">
+                    <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off">
+                    <button type="submit" id="add-btn" aria-label="Add Task">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                </div>
+            </form>
 
-        <section class="input-section">
-            <div class="input-wrapper">
-                <input type="text" id="todo-input" placeholder="What's on your mind?">
-                <button id="add-btn" class="glow-btn">Add Task</button>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
             </div>
-        </section>
 
-        <div class="list-container">
-            <div id="todo-list" class="scroll-container">
-                <!-- Sample items to showcase the UI -->
-                <div class="todo-item appear">
-                    <div class="checkbox-wrapper">
-                        <div class="custom-checkbox"></div>
-                    </div>
-                    <span>Design a premium UI concept</span>
-                    <button class="delete-btn">&times;</button>
-                </div>
-                <div class="todo-item appear" style="animation-delay: 0.1s">
-                    <div class="checkbox-wrapper">
-                        <div class="custom-checkbox checked"></div>
-                    </div>
-                    <span class="completed">Master CSS animations</span>
-                    <button class="delete-btn">&times;</button>
-                </div>
-                <div class="todo-item appear" style="animation-delay: 0.2s">
-                    <div class="checkbox-wrapper">
-                        <div class="custom-checkbox"></div>
-                    </div>
-                    <span>Implement glassmorphism effects</span>
-                    <button class="delete-btn">&times;</button>
-                </div>
+            <div class="list-wrapper">
+                <div id="todo-list"></div>
             </div>
+
+            <footer class="app-footer">
+                <span id="items-left">0 items left</span>
+                <button id="clear-completed" class="text-btn">Clear completed</button>
+            </footer>
         </div>
-
-        <footer class="app-footer">
-            <div class="stats">
-                <span>3 Total</span>
-                <span>1 Completed</span>
-            </div>
-            <button class="clear-btn">Clear All</button>
-        </footer>
-    </main>
-
+    </div>
     <script src="script.js"></script>
 </body>
-</html>
+</html>
